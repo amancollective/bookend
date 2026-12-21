@@ -1,0 +1,29 @@
+# Lets "Deploy to Render" set up Bookend in a few clicks. Your transactions and receipts are kept
+# on a disk, which needs one of Render's paid plans.
+services:
+  - type: web
+    name: bookend
+    runtime: node
+    plan: starter
+    buildCommand: echo "Nothing to build"
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    disk:
+      name: bookend-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: BOOKEND_PASSWORD
+        generateValue: true
+      - key: BOOKEND_SECRET
+        generateValue: true
+      - key: BOOKEND_DATA_DIR
+        value: /var/data
+      - key: BOOKEND_TRUST_PROXY
+        value: "1"
+      - key: BOOKEND_AI_KEY
+        sync: false
+      - key: TZ
+        sync: false

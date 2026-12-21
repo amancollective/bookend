@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bookend: bookkeeping that sorts itself, and asks you about the rest</title>
+  <meta name="description" content="Bookend sorts your business's bank transactions into categories the way you would, matches receipts, asks you only about the ones it can't be sure of, and gives you and your accountant a one-page summary each month. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#F1FAF5">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Bookend" class="logo" width="142" height="36">
+    <nav><a href="app/#demo">Try the demo</a><a href="https://github.com/amancollective/bookend#install-it">Install</a><a href="https://github.com/amancollective/bookend">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Books kept current, without the monthly catch-up.</h1>
+      <p>Import your bank's file. Bookend sorts every transaction it can from your own rules and past answers, asks an AI model about payees it hasn't seen before if you want it to, and asks you about the rest in plain questions. At the end of the month you have a one-page summary and a file your accountant can use.</p>
+      <p class="cta"><a class="btn primary" href="app/#demo">Try the demo</a><a class="btn" href="https://github.com/amancollective/bookend#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Bookend's month page for a made-up bakery: money in, money out and what's left over, a six-month chart, and the questions still waiting, such as whether a Home Depot purchase was for the bakery." width="1400" height="860">
+    </section>
+    <section class="card">
+      <h2>How a month goes</h2>
+      <ol class="flow">
+        <li><b>Import.</b> Download your account's CSV, OFX or QFX file from your bank and drop it in. Bookend reads most banks' layouts, and skips anything already imported.</li>
+        <li><b>Sort.</b> Your rules and past answers sort the payees you've seen before. New payees go to the AI model if you added a key; it only sorts the ones it's sure of.</li>
+        <li><b>Answer.</b> Anything left becomes a question, like "Was this for the bakery or for home?" Your answer covers that payee from then on.</li>
+        <li><b>Send.</b> Download the month's summary and the transactions with their categories for your accountant.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Learns your categories</b>Every answer you give becomes the rule for that payee. You can add rules for payees whose names change, such as payroll.</li>
+        <li><b>Questions only when needed</b>The AI model sorts what it's sure of, and you can check its choices. Everything else waits for you.</li>
+        <li><b>Receipt matching</b>Add photos or PDFs. Bookend matches each one to its transaction by amount and date, and suggests the likely one when a tip changed the total.</li>
+        <li><b>A monthly summary</b>Money in and out by category, what's left over, and how many larger spends have a receipt. Transfers and personal spending aren't counted.</li>
+        <li><b>Files for your accountant</b>A CSV of transactions with their categories, and the summary, ready to open in a spreadsheet.</li>
+        <li><b>Your data stays yours</b>It runs on your computer or your server. Only new payees and receipts go to the AI service, and only if you add a key.</li>
+      </ul>
+    </section>
+    <section class="card note">
+      <h2>What it isn't</h2>
+      <p>Bookend keeps your transactions sorted so your books are easy to finish. It doesn't file taxes, send invoices or replace your accountant, and its AI suggestions can be wrong, which is why it shows you which ones it made.</p>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Bookend is made by Aman Dudeja. To get it set up for your business, or for someone to look at the numbers it keeps, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Bookend is open source under the AGPL-3.0 licence. The bakery, payees and amounts in the demo are made up. Bank, payroll and AI service names belong to their owners; Bookend isn't connected with any of them.</footer>
+</body>
+</html>

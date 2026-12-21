@@ -1,0 +1,27 @@
+@font-face { font-family: 'Manrope'; src: url('fonts/manrope.woff2') format('woff2'); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: 'Public Sans'; src: url('fonts/public-sans.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+:root { --bg: #F1FAF5; --card: #FFFFFF; --ink: #0B2F20; --body: #355847; --mute: #5E7D6D; --line: #D3E7DB; --acc: #145A3C; --mint: #3CCB8C; --amber: #B45309; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--body); font: 17px/1.6 'Public Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: var(--acc); text-underline-offset: 3px; }
+h1, h2 { font-family: 'Manrope', system-ui, sans-serif; color: var(--ink); letter-spacing: -.025em; line-height: 1.08; margin: 0 0 14px; font-weight: 780; }
+h1 { font-size: clamp(36px, 5vw, 58px); max-width: 15em; }
+h2 { font-size: 27px; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 20px; max-width: 1120px; margin: 0 auto; padding: 20px 24px; }
+.top nav { display: flex; gap: 20px; flex-wrap: wrap; }
+.top nav a { color: var(--ink); text-decoration: none; font-weight: 650; }
+.logo { height: 36px; width: auto; }
+main { max-width: 1120px; margin: 0 auto; padding: 0 24px 40px; }
+.hero { padding: 30px 0 20px; }
+.hero > p { max-width: 36em; font-size: 19px; }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; margin: 26px 0 34px; }
+.btn { display: inline-flex; padding: 12px 20px; border-radius: 10px; font-weight: 650; text-decoration: none; border: 1px solid #B9D6C5; color: var(--ink); background: var(--card); }
+.btn.primary { background: var(--acc); border-color: var(--acc); color: #fff; }
+.shot { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 18px 40px rgba(11,47,32,.08); }
+section { margin: 40px 0; }
+ul.feats { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px 30px; }
+ul.feats b { color: var(--ink); display: block; font-family: 'Manrope', sans-serif; font-size: 19px; }
+ol.flow { padding-left: 22px; margin: 0; } ol.flow li { margin: 6px 0; } ol.flow b { color: var(--acc); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
+.note { border-left: 4px solid var(--mint); padding-left: 14px; }
+.foot { max-width: 1120px; margin: 0 auto; padding: 24px; color: var(--mute); font-size: 14px; border-top: 1px solid var(--line); }

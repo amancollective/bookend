@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; frame-src 'self' blob:; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#F1FAF5">
+<title>Bookend</title>
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="demo-bar" id="demo-bar" hidden>Demo with a made-up bakery. Nothing is sent anywhere, and changes stay in this tab. <a href="../">About Bookend</a></div>
+
+<section id="login" class="login" hidden>
+  <img src="../logo.svg" alt="Bookend" width="190" height="48">
+  <form id="login-form">
+    <label>Password <input type="password" id="login-password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit">Sign in</button>
+    <p class="error" id="login-error" role="alert"></p>
+  </form>
+</section>
+
+<div id="shell" class="shell" hidden>
+  <nav class="side" aria-label="Main">
+    <a class="brand" href="#/overview"><img src="../logo.svg" alt="Bookend" width="140" height="36"></a>
+    <a href="#/overview" data-nav="overview">This month</a>
+    <a href="#/questions" data-nav="questions">Questions <span class="count" id="q-count" hidden></span></a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/receipts" data-nav="receipts">Receipts</a>
+    <a href="#/import" data-nav="import">Import</a>
+    <a href="#/rules" data-nav="rules">Categories and rules</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+    <span class="biz-name" id="biz-name"></span>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="../shared/engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
